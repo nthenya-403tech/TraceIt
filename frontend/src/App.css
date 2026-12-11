@@ -1,0 +1,146 @@
+/* GLOBAL STYLING */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fb;
+  color: #1e293b;
+}
+
+/* NAVIGATION */
+.navbar {
+  background-color: #102a43 !important;
+  padding: 18px 5%;
+}
+
+.navbar-brand {
+  color: #ffffff !important;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.navbar .nav-link,
+.navbar .btn {
+  color: rgb(221, 125, 14);
+}
+
+/* BUTTONS */
+.btn {
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #176b87;
+  border-color: #176b87;
+}
+
+.btn-primary:hover {
+  background-color: #12546b;
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background-color: #159d83;
+  border-color: #159d83;
+}
+
+.btn-success:hover {
+  background-color: #117c68;
+}
+
+/* ITEM CARDS */
+.card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.09) !important;
+}
+
+.card-body {
+  padding: 22px;
+}
+
+.card-title {
+  color: #102a43;
+  font-weight: 700;
+}
+
+/* SEARCH AND FILTERS */
+.form-control,
+.form-select {
+  border: 1px solid #dbe3ec;
+  border-radius: 9px;
+  padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #176b87;
+  box-shadow: 0 0 0 3px rgba(23, 107, 135, 0.12);
+}
+
+/* SECTION HEADINGS */
+h1, h2, h3, h4 {
+  color: #102a43;
+  font-weight: 800;
+}
+
+/* BADGES */
+.badge {
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+.hero-section {
+  background-image:
+    linear-gradient(
+      rgba(8, 31, 52, 0.55),
+      rgba(8, 31, 52, 0.55)
+    ),
+    url('https://images.unsplash.com/photo-1763615834709-cd4b196980db?auto=format&fit=crop&fm=jpg&q=85&w=2400');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 150px 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.hero-section h1,
+.hero-section p {
+  color: white;
+}
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
